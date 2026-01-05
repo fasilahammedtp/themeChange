@@ -1,27 +1,21 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 function App() {
-  const [isDark, setIsDark] = useState(false);
+  const [quotes, setQuotes] = useState([]);
 
-  function switchTheme() {
-    setIsDark(!isDark);
-  }
+  useEffect(() => {
+    fetch("https://dummyjson.com/quotes")
+      .then((res) => res.json())
+      .then((data) => {
+        setQuotes(data.quotes.slice(0, 10));
+      });
+  }, []); 
 
   return (
-    <div
-      style={{
-        backgroundColor: isDark ? "black" : "white",
-        color: isDark ? "white" : "black",
-        height: "100vh",
-        display: "flex",
-        justifyContent: "center",
-        alignItems: "center",
-        flexDirection: "column",
-      }}
-    >
-      <button onClick={switchTheme}>
-        Switch Theme
-      </button>
+    <div>
+      {quotes.map((item) => (
+        <h1 key={item.id}>{item.quote}</h1>
+      ))}
     </div>
   );
 }

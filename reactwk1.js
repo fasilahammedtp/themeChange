@@ -525,6 +525,99 @@
 // export default App;
 //
 //eg2---->conditional styling
+// import { useState } from "react";
+//
+// function App(){
+//   const[active,setActive]=useState(false);
+// return(
+//   <>
+//   <h1 style={{color:active?"red":"green"}}>hello world</h1>
+//   <button onClick={()=>setActive(!active)}>toggle</button>
+//   </>
+// )
+// }
+// export default App
+//________________________________________________________________________________________________________________________________________________________
+//-----------------------------------------React Boostrap----------------------------------
+//React boostrap is a library that provides Boostrap components as React components,so we can build UI faster without writing CSS from scratch.
+//_______________________________________________________________________________________________________________________________________________________
+//-------------------------------------------------------------------TASK-1--------------------------------------------------------------------------------
+//Task-hooks
+//create a React app where there will be a button called "switch Theme", when the button is clicked the backgroud color will change to dark, and if it -
+//again clicked the background color will change to white.
+// import {useState} from "react";
+//
+// function App(){
+//   const[dark,setDark]=useState(false)
+//
+//   function switchTheme(){
+//     setDark(!dark)
+//   }
+//   return(
+//     <div style={{
+//        backgroundColor:dark? "black" : "white",
+//       height:"100vh",
+//       display:"flex",
+//       justifyContent:"center",
+//       alignItems:"center",
+//     }}>
+//       <button onClick={switchTheme}>switch Theme</button>
+//     </div>
+//   )
+// }
+// export default App;
+//_________________________________________________________________________________________________________________________________________________________
+//---------------------------------------------React Strict Mode-----------------------------
+//react strict mode is a set of development tools that helps us catch potential problems in the code before they become actual bugs. it runs only in dev-
+//lopment and does not affect production.
+//_________________________________________________________________________________________________________________________________________________________
+//-----------------------------------------React component Composition-----------------------
+//component composition in React means building complex UI by combining smaller ,reusable components.instead of writing everything in one component,-
+//we split the UI into parent and child components.
+//---eg-->create a parent component and use two child components inside it
+//---Header.jsx---
+// function Header(){
+//     return <h1>from Header</h1>
+// }
+// export default Header;
+//
+//---Footer.jsx---
+// function Footer(){
+//     return <h1>from Footer</h1>
+// }
+// export default Footer;
+//
+//---App.jsx---
+// import Header from "./Header";
+// import Footer from "./Footer";
+//
+// function App(){
+//   return(
+//     <div>
+//       <Header/>
+//       <Footer/>
+//     </div>
+//   )
+// }
+// export default App;
+//_________________________________________________________________________________________________________________________________________________________
+//-----------------------------------React Fragment(<> </>)---------------------------
+//React fragment is used to group multiple elements without adding an extra <div> to the DOM
+//eg--->
+// function App(){
+//     return (
+//         <>
+//         <h1>hello</h1>
+//         <p>world</p>
+//         </>
+//     )
+// }
+// export default App;
+//_________________________________________________________________________________________________________________________________________________________
+//-------------------------------------------------------------------TASK-2--------------------------------------------------------------------------------
+//task-fetch
+//?-Create a React App where you fetch quotes from “https://dummyjson.com/quotes” end point using fetch and list the first 10 post in React. - use useEffect-
+//to load the data everytime when you reload the webpage,use map method to list the quotes in a h1 tag.For example visit this webste:https://nt5gqo.csb.app/
 
 
 
@@ -538,34 +631,9 @@
 
 
 
-//------------------------------------------------------------------------
 
-// 1
-// - Hooks?
 
-// 2
-// - useState
 
-// 3
-// - props
-
-// 4
-// - State vs Props
-
-// 5
-// - Conditional Rendering
-
-// 6
-// - List and Keys |
-
-// 7
-// - Event Handling
-
-// 8
-// - Multiple Ways of Fetching Events
-
-// 9
-// - useRef 
 
 
 
